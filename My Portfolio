@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aditya Mishra | Data Analyst Portfolio</title>
+    <style>
+        :root {
+            --primary-color: #0056b3; /* A professional blue */
+            --secondary-color: #333;
+            --background-color: #f4f4f9;
+            --card-background: #ffffff;
+            --border-radius: 8px;
+            --font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            font-family: var(--font-family);
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: var(--background-color);
+            color: var(--secondary-color);
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        /* --- Header/Hero Section --- */
+        .header {
+            text-align: center;
+            padding: 40px 20px;
+            background-color: var(--card-background);
+            border-bottom: 5px solid var(--primary-color);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            margin-bottom: 30px;
+            border-radius: var(--border-radius);
+        }
+
+        .header h1 {
+            color: var(--primary-color);
+            margin-bottom: 5px;
+            font-size: 2.5em;
+        }
+
+        .header p {
+            font-size: 1.1em;
+            color: #666;
+        }
+
+        /* --- Section Styling --- */
+        .section {
+            background-color: var(--card-background);
+            padding: 30px;
+            margin-bottom: 30px;
+            border-radius: var(--border-radius);
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+        }
+
+        .section h2 {
+            color: var(--primary-color);
+            border-bottom: 2px solid #e0e0e0;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+
+        /* --- Skills Table --- */
+        .skills-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        .skills-table th, .skills-table td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+
+        .skills-table th {
+            background-color: #f0f0f0;
+            color: var(--secondary-color);
+            width: 30%; /* Gives context column a fixed width */
+        }
+
+        /* --- Projects Styling --- */
+        .project-card {
+            margin-bottom: 20px;
+            padding: 20px;
+            border: 1px solid #eee;
+            border-radius: var(--border-radius);
+            transition: box-shadow 0.3s ease;
+        }
+        
+        .project-card:hover {
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .project-card h3 {
+            color: var(--secondary-color);
+            margin-top: 0;
+        }
+
+        .project-card ul {
+            list-style-type: square;
+            padding-left: 20px;
+        }
+
+        /* --- Education/Contact Table --- */
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .data-table th, .data-table td {
+            padding: 12px;
+            border-bottom: 1px solid #ddd;
+            text-align: left;
+        }
+
+        .data-table th {
+            width: 35%;
+            color: var(--primary-color);
+        }
+
+        /* --- Contact Info --- */
+        .contact-info {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: space-between;
+        }
+
+        .contact-item {
+            flex: 1 1 300px;
+            min-width: 250px;
+            padding: 15px;
+            background-color: #f9f9f9;
+            border-left: 3px solid var(--primary-color);
+            border-radius: 4px;
+        }
+
+        .contact-item strong {
+            display: block;
+            margin-bottom: 5px;
+            color: var(--secondary-color);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="header">
+            [cite_start]<h1>Aditya Mishra [cite: 1, 2]</h1>
+            <p>Data Science and Analytics Enthusiast | Specializing in SQL, Python, and Power BI</p>
+            [cite_start]<p>On the verge of completion of **Master in Data Science and Analytics with Artificial Intelligence** [cite: 33]</p>
+        </div>
+
+        <div class="section" id="skills">
+            <h2>🛠️ Technical Skills</h2>
+            <table class="skills-table">
+                <thead>
+                    <tr>
+                        <th>Category</th>
+                        <th>Skills</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>**Programming**</td>
+                        [cite_start]<td>SQL, Python [cite: 6]</td>
+                    </tr>
+                    <tr>
+                        <td>**Applications**</td>
+                        [cite_start]<td>Advanced Excel, MySQL, Tableau, Power BI [cite: 7]</td>
+                    </tr>
+                    <tr>
+                        <td>**Data Analytics**</td>
+                        [cite_start]<td>Data Cleaning, EDA, Data Modelling, Insight Extraction [cite: 8]</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="section" id="projects">
+            <h2>💡 Data Analytics Projects</h2>
+
+            <div class="project-card">
+                [cite_start]<h3>Power BI Cancer Analysis Dashboard (2022 Global Dataset) [cite: 10, 11]</h3>
+                <ul>
+                    [cite_start]<li>Built a 2-page interactive dashboard visualizing 2022 global cancer data with KPIs[cite: 12].</li>
+                    [cite_start]<li>Performed data cleaning, transformation, and modelling using Power Query and relationship design[cite: 13].</li>
+                    [cite_start]<li>Created DAX-based KPIs: Total Cases, Total Deaths, ASR (Age-Standardized Rate), and Lifetime Risk percentage[cite: 14].</li>
+                    [cite_start]<li>Analyzed patterns by age, sex, and cancer type; highlighted top 5 cancer types with comparative metrics[cite: 15].</li>
+                    [cite_start]<li>Produced actionable insights on global cancer burden and demographic risk distribution[cite: 16].</li>
+                </ul>
+            </div>
+
+            <div class="project-card">
+                [cite_start]<h3>Rock Music Analytics Using MySQL [cite: 17]</h3>
+                <ul>
+                    [cite_start]<li>Designed a normalized SQL database and wrote complex queries using JOIN, GROUP BY, HAVING, and subqueries to analyze artist and track performance[cite: 18].</li>
+                    [cite_start]<li>Optimized query performance by eliminating unnecessary subqueries and using proper indexing and filtering[cite: 20].</li>
+                    [cite_start]<li>Built queries to identify top rock artists, track counts, and genre-based patterns from the dataset[cite: 19].</li>
+                    [cite_start]<li>Generated a final report summarizing insights such as top 10 rock bands and genre distribution[cite: 21].</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="section" id="education">
+            <h2>🎓 Education</h2>
+            <table class="data-table">
+                <tr>
+                    <th>Degree/Course</th>
+                    <th>Institution</th>
+                    <th>Year/Status</th>
+                </tr>
+                <tr>
+                    [cite_start]<td>Master in Data Science and Analytics with AI [cite: 33]</td>
+                    [cite_start]<td>Itvedant [cite: 33]</td>
+                    [cite_start]<td>2025 (On the Verge of Completion) [cite: 23]</td>
+                </tr>
+                <tr>
+                    [cite_start]<td>MCA [cite: 34]</td>
+                    [cite_start]<td>IGNOU [cite: 34]</td>
+                    [cite_start]<td>2025 - present [cite: 24]</td>
+                </tr>
+                <tr>
+                    [cite_start]<td>Bachelor's Degree [cite: 35]</td>
+                    [cite_start]<td>Delhi University [cite: 35]</td>
+                    [cite_start]<td>2021-2024 [cite: 25]</td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="section" id="contact">
+            <h2>📞 Contact & Personal Dossier</h2>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <strong>Email</strong>
+                    [cite_start]<p><a href="mailto:iadityamishra12@gmail.com">iadityamishra12@gmail.com</a> [cite: 3]</p>
+                </div>
+                <div class="contact-item">
+                    <strong>Phone</strong>
+                    [cite_start]<p>8851319747 [cite: 4]</p>
+                </div>
+                <div class="contact-item">
+                    <strong>Address</strong>
+                    [cite_start]<p>No.722, Gali No. 29, Baba Surdas Colony, Faridabad, Haryana, 121003 [cite: 46]</p>
+                </div>
+                <div class="contact-item">
+                    <strong>Languages Known</strong>
+                    [cite_start]<p>Hindi, English [cite: 41]</p>
+                </div>
+                <div class="contact-item">
+                    <strong>Hobbies</strong>
+                    [cite_start]<p>Playing Sports, Watching movies [cite: 42]</p>
+                </div>
+            </div>
+        </div>
+
+        <div style="text-align: center; padding: 20px; font-size: 0.8em; color: #999;">
+            [cite_start]<p>Last updated: December 5, 2025 [cite: 47]</p>
+        </div>
+
+    </div>
+</body>
+</html>
